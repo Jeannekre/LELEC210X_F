@@ -99,7 +99,7 @@ def main():
         if not any(ax.has_data() for ax in ax_array[fig_name].values()):
             plt.close(fig)  # e.g. estimators figure when SUMMARIES only lists tests
             continue
-        out_path = f"{prefix}_{fig_name}.png"
+        out_path = f"{prefix}_{fig_name}.pdf"
         fig.savefig(out_path)
         print(f"Saved {out_path}")
 

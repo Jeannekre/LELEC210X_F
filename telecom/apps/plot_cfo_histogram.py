@@ -54,7 +54,7 @@ def main():
     # derive the prefix from the trace path.
     out_prefix = None
     if args.out:
-        suffix = "_cfo_histogram.png"
+        suffix = "_cfo_histogram.pdf"
         out_prefix = args.out[:-len(suffix)] if args.out.endswith(suffix) else os.path.splitext(args.out)[0]
 
 

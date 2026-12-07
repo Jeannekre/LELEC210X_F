@@ -234,7 +234,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '2'
+    value: '12'
   states:
     bus_sink: false
     bus_source: false
@@ -442,7 +442,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '0.5'
+    value: '0.0394'
   states:
     bus_sink: false
     bus_source: false
@@ -494,7 +494,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: '"./export/gnu_output"'
+    value: '"./export/export_moose_N12"'
   states:
     bus_sink: false
     bus_source: false

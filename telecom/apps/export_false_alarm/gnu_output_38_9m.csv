@@ -1,0 +1,2 @@
+esn0,n_received,n_correct,n_sent,n_missed,miss_rate,per,bit_errors,ber,cfo_rmse_norm,sto_rmse_symbols,est_esn0_mean,est_sig_pow,payload_len,drate,fsamp,packets_per_esn0,is_simulation,esn0_bin_width,EsN0_min,EsN0_max,n_EsN0
+-50.0,2,0,50000,49998,0.99996,1.0,822,0.51375,0.0,9.513148795220223,-10.81052431932772,0.0003809165064012632,100,50000.0,400000.0,50000,True,,-50,-50,1

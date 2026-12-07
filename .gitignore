@@ -61,9 +61,6 @@ telecom\python\TA*.py
 
 telecom/build/*
 
-telecom/**/*.csv
-telecom/**/*.png
-telecom/**/*.txt
 
 # FPGA
 
